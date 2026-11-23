@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "PK Traduction",
-  "version": "2026.11.2",
-  "description": "Instant translation with popup display. Made by PK-Labs.",
+  "name": "PK Traduction · Mondary",
+  "version": "2026.11.3",
+  "description": "Instant translation with popup display. Made by Mondary · PK-Labs.",
   "short_name": "PK-Labs Trad",
   "permissions": [
     "storage",

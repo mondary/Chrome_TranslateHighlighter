@@ -1,5 +1,9 @@
 # Changelog
 
+## [2026.11.3] - 2026-11-23
+### Changed
+- Fiche Chrome Web Store : titre du paquet « PK Traduction · Mondary » et résumé « Made by Mondary · PK-Labs ». Le manifeste ne demande plus activeTab, ce qui corrige le refus du 17 nov. ; paquet envoyé à l'examen.
+
 ## [2026.11.2] - 2026-11-23
 ### Changed
 - Dépôt allégé : le kit d'upload Chrome Web Store (`store/cws/`), ses captures sources
