@@ -1,5 +1,11 @@
 # Changelog
 
+## [2026.11.2] - 2026-11-23
+### Changed
+- Dépôt allégé : le kit d'upload Chrome Web Store (`store/cws/`), ses captures sources
+  (`store/media-kit/cws-2026/`) et le zip de build local périmé `release/PK-Traduction-2026.10.4.zip`
+  sont désormais ignorés — kit non documenté, doublons de `store/assets` et `store/screenshots`
+
 ## [2026.11.1] - 2026-11-17
 ### Fixed
 - Refus Chrome Web Store (« Purple Potassium ») : retrait de la permission `activeTab`, déclarée

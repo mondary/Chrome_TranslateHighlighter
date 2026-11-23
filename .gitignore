@@ -23,3 +23,7 @@ __pycache__/
 .inspi
 # bundle FTP généré par scripts/website.sh (déposé tel quel sur le FTP)
 store/website/
+# artefacts locaux de packaging (doublons de store/assets et store/screenshots)
+store/cws/
+store/media-kit/cws-2026/
+release/PK-Traduction-2026.10.4.zip
